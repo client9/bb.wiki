@@ -122,7 +122,7 @@ Converts things like `rgba(0,1,2,0.15)` to `rgb(1 2 3 / 15%)`.  This mostly styl
 
 ### Redo `!important`
 
-Instead of littering the CSS with `!important`, put all rules into a layer.  This should have a lot of space and sanity.
+Instead of littering the CSS with `!important`, put all rules into a [@layer](https://developer.mozilla.org/en-US/docs/Web/CSS/@layer).  This should have a lot of space and sanity.
 
 ### Convert all media queries to modern format.
 
