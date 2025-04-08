@@ -97,6 +97,25 @@ Thoughts:
 * And let the caller set additional margins as needed.
 
 
+### Convert media queries for Heading and Display to clamp
+
+```
+h1, .h1 {
+  font-size: calc(1.375rem + 1.5vw);
+}
+@media (min-width: 1200px) {
+  h1, .h1 {
+    font-size: 2.5rem;
+  }
+}
+```
+
+Could be 
+```
+font-size: clamp(1.375rem, 1.375rem+1.5vw, 2.5rem);
+```
+
+
 ### Convert Colors to Modern Format
 
 Converts things like `rgba(0,1,2,0.15)` to `rgb(1 2 3 / 15%)`.  This mostly style but the percentage format sometimes saves a character or two.
