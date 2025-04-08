@@ -89,6 +89,8 @@ The container classes:
 * Large has min-width: 992, but then defines a max-width at 960.
 * I can't figure out why the max-width is set to the value it is.  There doesn't seem to be any consistency.
 
+Thoughts:
+
 * Keeping the multiple of 12 is a good idea.
 * Change to `calc(breakpoint - (breakpoint % 12))` (TBD if works in CSS or if raw value is needed)
 * Use as a much screen as you can.
