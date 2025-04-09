@@ -117,6 +117,8 @@ font-size: clamp(1.375rem, 1.375rem+1.5vw, 2.5rem);
 
 ### Redo `!important`
 
+[Maybe in BS6](https://github.com/twbs/bootstrap/commit/4d08a84eb19715e6e2968fd6efb08500b7dd6c83#diff-faf5c61d83af49020af8943c05226ca59b56525abac2c3c29298def71d9bea81)! 
+
 Instead of littering the CSS with `!important`, put all rules into a [@layer](https://developer.mozilla.org/en-US/docs/Web/CSS/@layer).  This should have a lot of space and sanity.
 
 ### Convert small rules to one-liners
