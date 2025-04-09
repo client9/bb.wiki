@@ -80,6 +80,14 @@ Status: Done.  Works great.
 
 Instead of littering the CSS with `!important`, put all rules into a [@layer](https://developer.mozilla.org/en-US/docs/Web/CSS/@layer).  This should have a lot of space and sanity.
 
+### Fix themes support for NavBar
+
+Navbar in BS 5.3.X has broken theme support.
+
+[See comment on Github](https://github.com/twbs/bootstrap/issues/41310#issuecomment-2767656755)
+
+Fixed.
+
 ### Convert small rules to one-liners
 
 Status: Mostly done, not critical.
