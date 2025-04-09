@@ -48,10 +48,6 @@ Got: To make themes, requires a mix of SCSS, custom propreties, and likely some 
 
 Want: Make themes by providing custom properites.  Should be able to make "theme packs" or change themes easily.
 
-## Possible Changes
-
-
-
 ## Various Changes
 
 Mostly complete.
@@ -78,11 +74,15 @@ font-size: clamp(1.375rem, 1.375rem+1.5vw, 2.5rem);
 
 ### Redo `!important`
 
-[Maybe in BS6](https://github.com/twbs/bootstrap/commit/4d08a84eb19715e6e2968fd6efb08500b7dd6c83#diff-faf5c61d83af49020af8943c05226ca59b56525abac2c3c29298def71d9bea81)! 
+[Maybe in BS6](https://github.com/twbs/bootstrap/commit/4d08a84eb19715e6e2968fd6efb08500b7dd6c83#diff-faf5c61d83af49020af8943c05226ca59b56525abac2c3c29298def71d9bea81)!   That's a more complicated set of layers, but removes a lot of the !importan stuff.
+
+Status: Done.  Works great.
 
 Instead of littering the CSS with `!important`, put all rules into a [@layer](https://developer.mozilla.org/en-US/docs/Web/CSS/@layer).  This should have a lot of space and sanity.
 
 ### Convert small rules to one-liners
+
+Status: Mostly done, not critical.
 
 Yeah, not the common convention but change simple to rules to be "one-liners":
 
@@ -92,19 +92,27 @@ Yeah, not the common convention but change simple to rules to be "one-liners":
 
 ### Convert all media queries to modern format.
 
+Status: Done. Works great.
+
 Instead of `min-width:` use `width >=`.  For some component this simplifies things.
 
 ### Convert Colors to Modern Format
 
+Status: Mostly done. There are a few more that need converting.
+
 Converts things like `rgba(0,1,2,0.15)` to `rgb(1 2 3 / 15%)`.  This mostly style but the percentage format sometimes saves a character or two.
 
 ## Change Column Floating point output 
+
+Status: Done.
 
 Grid collumns have excessive long values such as `33.33333333%`.
 
 Convert to `33.33%` or `calc(100% / 3)`
 
 ## Removed Opacity Utilities
+
+Status: Mostly done.. One or two RGBA issues remain.
 
 It's better to be explicity, than trying to turn opacity on and off.  They also add a lot of complexity which can now be handled by `color-mix` if needed.
 
@@ -113,9 +121,13 @@ It's better to be explicity, than trying to turn opacity on and off.  They also 
 
 ## Flex shortcut
 
+Status: Done. Works great.
+
 `flex: 0 0 auto`  to `flex: none`
 
 ## Remove webkit-sticky
+
+Status: Done. Works great.
 
 Removed `-webkit-sticky`  I could find no references to it online, so I assume it's obsolete.  "works for me"
 
