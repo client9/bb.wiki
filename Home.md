@@ -50,53 +50,6 @@ Want: Make themes by providing custom properites.  Should be able to make "theme
 
 ## Possible Changes
 
-### Breakpoints need adjusting for modern devices.
-
-WIP. 
-| Device | Resolution  |
-|--------|-------------|
-| iPhone SE   | 375 x 667 |
-| iPhone 14   |  390 x 844 |
-| iPhone 16   | 363 x 852 |
-| iPhone Pro Max |  428-932x |
-| iPad Mini   | 768x1024     |
-| iPad Air    |  820 x 1180  |
-| iPadPro 11  | 834 x 1194   |
-| iPadPro 13  | 1024 x 1366   |
-
-```
-BreakpointSmall: 576px
-BreakpointMedium: 768px
-BreakpointLarge: 992px
-BreakpointXLarge: 1200px
-BreakpointXXLarge: 1400px
-```
-
-Ever wonder why on iPad you don't get the desktop version?  Here's why:
-
-* Large could be made say 1024... then iPad Mini would get full use of the screen.
-* XLarge could be 1180
-* XXLarge maybe.. 1366
-
-Anyways WIP.  Haven't checked latest Samsung or Google devices.
-
-### Breakpoint Max Sizes need adjusting
-
-The container classes:
-
-* All are defined when width is greater than a certain breakpoint
-* Then a max-width is defined, which is a multiple of 12 to help in math/rounding in 12 column layout
-* Large has min-width: 992, but then defines a max-width at 960.
-* I can't figure out why the max-width is set to the value it is.  There doesn't seem to be any consistency.
-
-Thoughts:
-
-* Keeping the multiple of 12 is a good idea.
-* Change to `calc(breakpoint - (breakpoint % 12))` (TBD if works in CSS or if raw value is needed)
-* Use as a much screen as you can.
-* And let the caller set additional margins as needed.
-
-
 
 
 ## Various Changes
@@ -171,3 +124,51 @@ Removed `-webkit-sticky`  I could find no references to it online, so I assume i
 ### Source Maps
 
 My hacks do not natively support source maps.  It should be possible to add them later, but lower in priority for now.
+
+### Breakpoints need adjusting for modern devices.
+
+WIP. 
+| Device | Resolution  |
+|--------|-------------|
+| iPhone SE   | 375 x 667 |
+| iPhone 14   |  390 x 844 |
+| iPhone 16   | 363 x 852 |
+| iPhone Pro Max |  428-932x |
+| iPad Mini   | 768x1024     |
+| iPad Air    |  820 x 1180  |
+| iPadPro 11  | 834 x 1194   |
+| iPadPro 13  | 1024 x 1366   |
+
+```
+BreakpointSmall: 576px
+BreakpointMedium: 768px
+BreakpointLarge: 992px
+BreakpointXLarge: 1200px
+BreakpointXXLarge: 1400px
+```
+
+Ever wonder why on iPad you don't get the desktop version?  Here's why:
+
+* Large could be made say 1024... then iPad Mini would get full use of the screen.
+* XLarge could be 1180
+* XXLarge maybe.. 1366
+
+Anyways WIP.  Haven't checked latest Samsung or Google devices.
+
+### Breakpoint Max Sizes need adjusting
+
+The container classes:
+
+* All are defined when width is greater than a certain breakpoint
+* Then a max-width is defined, which is a multiple of 12 to help in math/rounding in 12 column layout
+* Large has min-width: 992, but then defines a max-width at 960.
+* I can't figure out why the max-width is set to the value it is.  There doesn't seem to be any consistency.
+
+Thoughts:
+
+* Keeping the multiple of 12 is a good idea.
+* Change to `calc(breakpoint - (breakpoint % 12))` (TBD if works in CSS or if raw value is needed)
+* Use as a much screen as you can.
+* And let the caller set additional margins as needed.
+
+
