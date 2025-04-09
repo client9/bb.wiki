@@ -48,7 +48,7 @@ Got: To make themes, requires a mix of SCSS, custom propreties, and likely some 
 
 Want: Make themes by providing custom properites.  Should be able to make "theme packs" or change themes easily.
 
-## Changes In Progress
+## Possible Changes
 
 ### Breakpoints need adjusting for modern devices.
 
@@ -97,7 +97,15 @@ Thoughts:
 * And let the caller set additional margins as needed.
 
 
+
+
+## Various Changes
+
+Mostly complete.
+
 ### Convert media queries for Heading and Display to clamp
+
+Status: Works great.
 
 ```
 h1, .h1 {
@@ -128,10 +136,6 @@ Yeah, not the common convention but change simple to rules to be "one-liners":
 * It's more visually dense and easily to read.
 * Makes rules more "greppable."
 * Makes final output closer to a minimized state (i.e. eliminate the need for minimization).
-
-## Various Changes
-
-Mostly complete.
 
 ### Convert all media queries to modern format.
 
