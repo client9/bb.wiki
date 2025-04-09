@@ -102,7 +102,7 @@ Status: Mostly done. There are a few more that need converting.
 
 Converts things like `rgba(0,1,2,0.15)` to `rgb(1 2 3 / 15%)`.  This mostly style but the percentage format sometimes saves a character or two.
 
-## Change Column Floating point output 
+### Change Column Floating point output 
 
 Status: Done.
 
@@ -110,7 +110,7 @@ Grid collumns have excessive long values such as `33.33333333%`.
 
 Convert to `33.33%` or `calc(100% / 3)`
 
-## Removed Opacity Utilities
+### Removed Opacity Utilities
 
 Status: Mostly done.. One or two RGBA issues remain.
 
@@ -119,13 +119,13 @@ It's better to be explicity, than trying to turn opacity on and off.  They also 
 * Removed various opacity utilities and variables.
 * Removed all "-rgb" variables. These are CSS hacks to do color mixing and transparency, which are no longer necessary
 
-## Flex shortcut
+### Flex shortcut
 
 Status: Done. Works great.
 
 `flex: 0 0 auto`  to `flex: none`
 
-## Remove webkit-sticky
+### Remove webkit-sticky
 
 Status: Done. Works great.
 
