@@ -139,6 +139,8 @@ My hacks do not natively support source maps.  It should be possible to add them
 
 ### Breakpoints need adjusting for modern devices.
 
+NOTE: Maybe [Maybe BS6 changed "XXL" to "2XL"](https://github.com/twbs/bootstrap/commit/ca2d5f613913eea1fb7e38c948878c684c12d3c0)
+
 WIP. 
 | Device | Resolution  |
 |--------|-------------|
