@@ -88,6 +88,11 @@ Navbar in BS 5.3.X has broken theme support.
 
 Fixed.
 
+### Grayscale/Dark Mode is too light.
+
+The default grayscale is too bright (or doesn't go dark enough).
+
+
 ### Convert small rules to one-liners
 
 Status: Mostly done, not critical.
