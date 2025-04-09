@@ -115,18 +115,9 @@ Could be
 font-size: clamp(1.375rem, 1.375rem+1.5vw, 2.5rem);
 ```
 
-
-### Convert Colors to Modern Format
-
-Converts things like `rgba(0,1,2,0.15)` to `rgb(1 2 3 / 15%)`.  This mostly style but the percentage format sometimes saves a character or two.
-
 ### Redo `!important`
 
 Instead of littering the CSS with `!important`, put all rules into a [@layer](https://developer.mozilla.org/en-US/docs/Web/CSS/@layer).  This should have a lot of space and sanity.
-
-### Convert all media queries to modern format.
-
-Instead of `min-width:` use `width >=`.  For some component this simplifies things.
 
 ### Convert small rules to one-liners
 
@@ -137,6 +128,16 @@ Yeah, not the common convention but change simple to rules to be "one-liners":
 * Makes final output closer to a minimized state (i.e. eliminate the need for minimization).
 
 ## Various Changes
+
+Mostly complete.
+
+### Convert all media queries to modern format.
+
+Instead of `min-width:` use `width >=`.  For some component this simplifies things.
+
+### Convert Colors to Modern Format
+
+Converts things like `rgba(0,1,2,0.15)` to `rgb(1 2 3 / 15%)`.  This mostly style but the percentage format sometimes saves a character or two.
 
 ## Change Column Floating point output 
 
