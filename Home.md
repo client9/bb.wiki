@@ -42,7 +42,6 @@ As a CSS-first, custom properties are used, making it clear how colors are being
 --bs-blue:    #0d6efd;
 --bs-primary: var(--bs-blue);
 --bs-btn-bg:  var(--bs-primary);
---
 ```
 
 ### Make changes without source code
