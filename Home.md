@@ -26,7 +26,24 @@ Given this, it's difficult for Bootstrap to make major changes.  Plus it's not a
 
 Got: Bootstrap is a SCSS first system.  A lot of SCSS variables are used and raw values are emited in the final CSS.  To understand what the CSS is doing, you need to go into SCSS source code.
 
-Want: A CSS first system, where properties are used instead of raw values.  This is especially important in themes, below.
+Want: A CSS first system, where properties are used instead of raw values.  This is especially important in themes, discussed later.
+
+An example is colors, where `blue` is defined.  And then `primary` is used with the raw color value.  Actually this value is used in many places in BS, but the CSS variabe `blue` is *not* used.  I'm not even sure why `blue` is even defined.   To understand what the color is, one needs to look at the SCSS code.
+
+```css
+--bs-blue:    #0d6efd;
+--bs-primary: #0d6efd;
+--bs-btn-bg:  #0d6efd;
+```
+
+As a CSS-first, custom properties are used, making it clear how colors are being used.  No need to look at SCSS.
+
+```css
+--bs-blue:    #0d6efd;
+--bs-primary: var(--bs-blue);
+--bs-btn-bg:  var(--bs-primary);
+--
+```
 
 ### Make changes without source code
 
