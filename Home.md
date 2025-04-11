@@ -68,6 +68,10 @@ Want: Make themes by providing custom properites.  Should be able to make "theme
 
 Mostly complete.
 
+## Remove "subtle" types
+
+Use a theme if you want different colors.
+
 ### Remove fixed "-light" and "-dark" variants.
 
 IMHO these are obsolete by using themes, and logical types (e.g. "-primary")
